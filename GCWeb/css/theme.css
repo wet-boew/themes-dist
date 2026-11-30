@@ -5493,6 +5493,11 @@ header .brand object {
 header .brand img {
   margin-bottom: 0.375em;
 }
+header .brand img[width] {
+  height: auto;
+  max-height: none;
+  max-width: 100%;
+}
 
 /* IE Tweaks */
 .lt-ie9 header .brand a {
@@ -18675,6 +18680,9 @@ Miscellaneous Utility CSS
   header .brand img {
     max-height: 30px;
   }
+  header .brand img[width] {
+    margin-bottom: -6px;
+  }
   /*
     WET-BOEW
     @title: Extra-small view and under (screen only)
@@ -19368,6 +19376,23 @@ Miscellaneous Utility CSS
   }
   .form-inline .label-inline:last-child {
     padding-right: 0;
+  }
+  /*
+   Banner (small view and over)
+   */
+  #wb-bnr .row {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+  }
+  #wb-bnr .row:before, #wb-bnr .row:after {
+    display: none;
+  }
+  #wb-bnr .row #wb-srch {
+    -ms-flex-item-align: end;
+        align-self: flex-end;
   }
   /*
     @title: Baseline styles for small breakpoint and over
@@ -21142,6 +21167,12 @@ Miscellaneous Utility CSS
   }
   .clr-rght-sm {
     clear: right;
+  }
+  /*
+   Banner (small view)
+   */
+  header .brand img[width] {
+    margin-bottom: calc(0.375em + 15px);
   }
   /*
     WET-BOEW
