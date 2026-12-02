@@ -1,7 +1,7 @@
 /*!
  * @title Web Experience Toolkit (WET) / Boîte à outils de l'expérience Web (BOEW)
  * @license wet-boew.github.io/wet-boew/License-en.html / wet-boew.github.io/wet-boew/Licence-fr.html
- * v20.1.0 - 2026-12-01
+ * v20.1.0 - 2026-12-02
  *
  */// ============================================
 // Accessible Combo Box Web Component
@@ -300,10 +300,10 @@ class GcComboBoxComponent extends HTMLElement {
 	&::-webkit-scrollbar-thumb {
 		background: #888;
 		border-radius: 3px;
+	}
 
-		&:hover {
-			background: #555;
-		}
+	&::-webkit-scrollbar-thumb:hover {
+		background: #555;
 	}
 }
 
